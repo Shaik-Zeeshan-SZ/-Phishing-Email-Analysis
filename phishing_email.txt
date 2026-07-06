@@ -1,0 +1,18 @@
+From: PayPal Security <support@paypaI-security.com>
+To: victim@example.com
+Subject: Urgent! Verify Your Account Immediately
+
+Dear Customer,
+
+We detected suspicious activity on your account.
+
+Your account will be suspended within 24 hours.
+
+Click the link below to verify your identity:
+
+http://paypal.verify-login-security.com/login
+
+Failure to verify your account will result in permanent suspension.
+
+Thank you,
+PayPal Security Team
