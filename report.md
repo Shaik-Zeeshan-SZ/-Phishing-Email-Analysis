@@ -1,97 +1,37 @@
-# Phishing Email Analysis Report
+# Task 2 - Phishing Email Analysis
 
 ## Objective
-To identify phishing characteristics in a suspicious email sample.
+Analyze a suspicious email sample and identify phishing characteristics.
 
-## Email Sample
-The analyzed email claims to be from PayPal Security and asks the recipient to verify their account immediately.
-
----
+## Email Overview
+The email claims to be from Microsoft Security and informs the user about an unusual sign-in attempt. It asks the recipient to verify their account using a provided link.
 
 ## Phishing Indicators
 
-### 1. Fake Sender Email
-Sender:
-support@paypaI-security.com
+### 1. Fake Sender Address
+The sender uses **security@microsoft-accountverify.com**, which is not an official Microsoft domain.
 
-- The sender is not from the official paypal.com domain.
-- The letter "I" is used instead of lowercase "l", making it look like PayPal.
+### 2. Suspicious Link
+The email contains the following link:
 
-**Status:** Suspicious
+http://microsoft-accountverify.com/login
 
----
+This domain is not owned by Microsoft and could redirect users to a fake login page.
 
-### 2. Urgent Language
+### 3. Urgent Language
+The email asks the user to verify the account within **12 hours**, creating pressure to act quickly.
 
-The email states:
+### 4. Generic Greeting
+The message begins with **"Dear User"** instead of using the recipient's actual name.
 
-"Your account will be suspended within 24 hours."
-
-This creates fear and pressures the user into acting quickly.
-
-**Status:** Phishing Trait
-
----
-
-### 3. Generic Greeting
-
-The email begins with:
-
-"Dear Customer"
-
-Legitimate companies usually address customers by name.
-
-**Status:** Suspicious
-
----
-
-### 4. Suspicious URL
-
-Link:
-
-http://paypal.verify-login-security.com/login
-
-The domain is not paypal.com.
-
-**Status:** Phishing
-
----
-
-### 5. Uses HTTP
-
-The website uses HTTP instead of HTTPS.
-
-**Status:** Unsafe
-
----
+### 5. Email Spoofing
+The attacker impersonates Microsoft Security to gain the victim's trust.
 
 ### 6. Social Engineering
+The email uses fear of account suspension to encourage the user to click the malicious link.
 
-The attacker attempts to scare the victim by threatening account suspension.
-
-**Status:** Present
-
----
-
-### 7. Email Spoofing
-
-The sender pretends to be PayPal.
-
-**Status:** Email Spoofing Detected
-
----
+### 7. Insecure URL
+The verification link uses **HTTP** instead of **HTTPS**, making it another warning sign.
 
 ## Conclusion
-
-The email contains multiple phishing characteristics including:
-
-- Fake sender address
-- Suspicious URL
-- Urgent language
-- Generic greeting
-- Social engineering
-- Email spoofing
-
-Threat Level: HIGH
-
-Users should never click the link or provide credentials.
+The email contains several phishing indicators, including a fake sender address, suspicious URL, urgency, social engineering, and email spoofing. It should be treated as a phishing attempt.

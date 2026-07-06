@@ -1,7 +1,5 @@
-
-
-Return-Path: <support@paypaI-security.com>
-Received: from unknownhost (203.0.113.45)
+Return-Path: <security@microsoft-accountverify.com>
+Received: from mail.fake-server.com (198.51.100.23)
 Authentication-Results:
 spf=fail
 dkim=fail
